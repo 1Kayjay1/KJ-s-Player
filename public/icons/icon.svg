@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#141414"/>
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#e50914" stroke-width="24"/>
+  <circle cx="256" cy="256" r="120" fill="none" stroke="#e50914" stroke-width="16"/>
+  <circle cx="256" cy="256" r="60" fill="#e50914"/>
+  <rect x="246" y="40" width="20" height="60" fill="#e50914"/>
+  <rect x="246" y="412" width="20" height="60" fill="#e50914"/>
+  <rect x="40" y="246" width="60" height="20" fill="#e50914"/>
+  <rect x="412" y="246" width="60" height="20" fill="#e50914"/>
+  <text x="256" y="280" text-anchor="middle" fill="#fff" font-size="48" font-weight="bold" font-family="Arial">KJ</text>
+</svg>

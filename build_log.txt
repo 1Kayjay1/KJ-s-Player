@@ -1,0 +1,446 @@
+﻿node.exe :  ΓÜá 
+Linting is disabled.
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" "C:\U
+sers\izzyv\AppData\Roa
+ming\ ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ( ΓÜá Linti   
+ ng is disabled.:S    
+tring) [], Remote    
+Exception
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  Γû▓ Next.js 14.2.35
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+ ΓÜá Found lockfile 
+missing swc 
+dependencies, 
+patching...
+ Γ¿» Failed to patch 
+lockfile, please try 
+uninstalling and 
+reinstalling next in 
+this workspace
+TypeError: Cannot 
+read properties of 
+undefined (reading 
+'os')
+    at fetchPkgInfo (C
+:\Users\izzyv\OneDrive
+\Documents\VideoPlayer
+\node_modules\next\dis
+t\lib\patch-incorrect-
+lockfile.js:73:25)
+    at process.process
+TicksAndRejections (no
+de:internal/process/ta
+sk_queues:105:5)
+    at async 
+Promise.all (index 0)
+    at async patchInco
+rrectLockfile (C:\User
+s\izzyv\OneDrive\Docum
+ents\VideoPlayer\node_
+modules\next\dist\lib\
+patch-incorrect-lockfi
+le.js:162:26)
+ ΓÜá Compiled with 
+warnings
+
+./src/app/download/pag
+e.tsx
+Attempted import 
+error: 'Navbar' is 
+not exported from 
+'@/components/Navbar' 
+(imported as 
+'Navbar').
+
+Import trace for 
+requested module:
+./src/app/download/pag
+e.tsx
+
+./src/lib/gamification
+/service.ts
+Attempted import 
+error: 
+'XP_FOR_LEVEL_77' is 
+not exported from 
+'./levels' (imported 
+as 'XP_FOR_LEVEL_77').
+
+Import trace for 
+requested module:
+./src/lib/gamification
+/service.ts
+./src/app/friends/page
+.tsx
+
+./src/lib/gamification
+/service.ts
+Attempted import 
+error: 
+'XP_FOR_LEVEL_77' is 
+not exported from 
+'./levels' (imported 
+as 'XP_FOR_LEVEL_77').
+
+Import trace for 
+requested module:
+./src/lib/gamification
+/service.ts
+./src/app/friends/page
+.tsx
+
+ ΓÜá Found lockfile 
+missing swc 
+dependencies, 
+patching...
+ ΓÜá Found lockfile 
+missing swc 
+dependencies, 
+patching...
+ Γ¿» Failed to patch 
+lockfile, please try 
+uninstalling and 
+reinstalling next in 
+this workspace
+TypeError: Cannot 
+read properties of 
+undefined (reading 
+'os')
+    at fetchPkgInfo (C
+:\Users\izzyv\OneDrive
+\Documents\VideoPlayer
+\node_modules\next\dis
+t\lib\patch-incorrect-
+lockfile.js:73:25)
+    at process.process
+TicksAndRejections (no
+de:internal/process/ta
+sk_queues:105:5)
+    at async 
+Promise.all (index 0)
+    at async patchInco
+rrectLockfile (C:\User
+s\izzyv\OneDrive\Docum
+ents\VideoPlayer\node_
+modules\next\dist\lib\
+patch-incorrect-lockfi
+le.js:162:26)
+ ΓÜá Compiled with 
+warnings
+
+./src/app/download/pag
+e.tsx
+Attempted import 
+error: 'Navbar' is 
+not exported from 
+'@/components/Navbar' 
+(imported as 
+'Navbar').
+
+Import trace for 
+requested module:
+./src/app/download/pag
+e.tsx
+
+./src/lib/gamification
+/service.ts
+Attempted import 
+error: 
+'XP_FOR_LEVEL_77' is 
+not exported from 
+'./levels' (imported 
+as 'XP_FOR_LEVEL_77').
+
+Import trace for 
+requested module:
+./src/lib/gamification
+/service.ts
+./src/lib/gamification
+/index.ts
+./src/lib/auth-context
+.tsx
+
+./src/lib/gamification
+/service.ts
+Attempted import 
+error: 
+'XP_FOR_LEVEL_77' is 
+not exported from 
+'./levels' (imported 
+as 'XP_FOR_LEVEL_77').
+
+Import trace for 
+requested module:
+./src/lib/gamification
+/service.ts
+./src/lib/gamification
+/index.ts
+./src/lib/auth-context
+.tsx
+
+ Γ£ô Compiled successfully
+   Skipping validation of types
+   Collecting page data ...
+ ΓÜá Found lockfile 
+missing swc 
+dependencies, 
+patching...
+   Generating static pages (0/30) ...
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Error: Element type 
+is invalid: expected 
+a string (for 
+built-in components) 
+or a class/function 
+(for composite 
+components) but got: 
+undefined.
+    at nM (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:616
+00)
+    at nL (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:645
+47)
+    at nB (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:675
+39)
+    at nD (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:666
+81)
+    at nL (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:648
+54)
+    at nB (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:675
+39)
+    at nM (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:585
+61)
+    at nL (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:645
+47)
+    at nI (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:470
+11)
+    at nM (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:477
+18) {
+  digest: '502868175'
+}
+
+Error occurred 
+prerendering page 
+"/download". Read 
+more: https://nextjs.o
+rg/docs/messages/prere
+nder-error
+
+Error: Element type 
+is invalid: expected 
+a string (for 
+built-in components) 
+or a class/function 
+(for composite 
+components) but got: 
+undefined.
+    at nM (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:616
+00)
+    at nL (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:645
+47)
+    at nB (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:675
+39)
+    at nD (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:666
+81)
+    at nL (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:648
+54)
+    at nB (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:675
+39)
+    at nM (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:585
+61)
+    at nL (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:645
+47)
+    at nI (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:470
+11)
+    at nM (C:\Users\iz
+zyv\OneDrive\Documents
+\VideoPlayer\node_modu
+les\next\dist\compiled
+\next-server\app-page.
+runtime.prod.js:12:477
+18)
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+Γ£à Firebase initialized successfully
+Loaded 484 achievements (30 secret)
+Loaded 276 tags
+   Generating static pages (7/30) 
+   Generating static pages (14/30) 
+   Generating static pages (22/30) 
+ Γ£ô Generating static pages (30/30)
+ Γ¿» Failed to patch 
+lockfile, please try 
+uninstalling and 
+reinstalling next in 
+this workspace
+TypeError: Cannot 
+read properties of 
+undefined (reading 
+'os')
+    at fetchPkgInfo (C
+:\Users\izzyv\OneDrive
+\Documents\VideoPlayer
+\node_modules\next\dis
+t\lib\patch-incorrect-
+lockfile.js:73:25)
+    at process.process
+TicksAndRejections (no
+de:internal/process/ta
+sk_queues:105:5)
+    at async 
+Promise.all (index 0)
+    at async patchInco
+rrectLockfile (C:\User
+s\izzyv\OneDrive\Docum
+ents\VideoPlayer\node_
+modules\next\dist\lib\
+patch-incorrect-lockfi
+le.js:162:26)
+    at async build (C:
+\Users\izzyv\OneDrive\
+Documents\VideoPlayer\
+node_modules\next\dist
+\build\index.js:2169:9
+)
+
+> Export encountered 
+errors on following 
+paths:
+	/download/page: 
+/download
